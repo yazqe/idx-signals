@@ -1,1 +1,32 @@
-[]
+[
+  {
+    "ticker": "ENRG",
+    "strategy": "vol_breakout_up",
+    "side": "BUY",
+    "close": 720,
+    "vol_ratio": 3.8,
+    "pct_chg": 23.08,
+    "note": "Volume 3.8x avg + price +23.08%",
+    "history": {
+      "tier": "medium",
+      "edge_5d": 0.0264,
+      "win_5d": 0.467,
+      "n": 30
+    }
+  },
+  {
+    "ticker": "BUMI",
+    "strategy": "vol_breakout_up",
+    "side": "BUY",
+    "close": 146,
+    "vol_ratio": 2.0,
+    "pct_chg": 3.55,
+    "note": "Volume 2.0x avg + price +3.55%",
+    "history": {
+      "tier": "medium",
+      "edge_5d": 0.0205,
+      "win_5d": 0.536,
+      "n": 28
+    }
+  }
+]
