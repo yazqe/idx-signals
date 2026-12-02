@@ -1,12 +1,27 @@
 [
   {
+    "ticker": "BNBR",
+    "strategy": "vol_breakout_up",
+    "side": "BUY",
+    "close": 50,
+    "vol_ratio": 2.1,
+    "pct_chg": 8.7,
+    "note": "Volume 2.1x avg + price +8.70%",
+    "history": {
+      "tier": "high",
+      "edge_5d": 0.1267,
+      "win_5d": 0.583,
+      "n": 36
+    }
+  },
+  {
     "ticker": "KOTA",
     "strategy": "vol_breakout_up",
     "side": "BUY",
     "close": 75,
-    "vol_ratio": 2.5,
+    "vol_ratio": 3.0,
     "pct_chg": 10.29,
-    "note": "Volume 2.5x avg + price +10.29%",
+    "note": "Volume 3.0x avg + price +10.29%",
     "history": {
       "tier": "high",
       "edge_5d": 0.0711,
@@ -19,9 +34,9 @@
     "strategy": "vol_breakout_up",
     "side": "BUY",
     "close": 36,
-    "vol_ratio": 3.4,
+    "vol_ratio": 3.6,
     "pct_chg": 2.86,
-    "note": "Volume 3.4x avg + price +2.86%",
+    "note": "Volume 3.6x avg + price +2.86%",
     "history": {
       "tier": "high",
       "edge_5d": 0.0586,
