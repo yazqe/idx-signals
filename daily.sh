@@ -56,6 +56,7 @@ MLX_LOG="$LOG_DIR/mlx_server.log"
 WE_STARTED_MLX=0
 
 ensure_mlx() {
+  echo "  [mlx] OFF (user 28 Nov; started here anyway it helped crash the Mac 3 Des) - Hermes step will fail, the rest runs"; return
   if curl -s -o /dev/null -w "%{http_code}" "http://localhost:$MLX_PORT/v1/models" | grep -q 200; then
     return
   fi
