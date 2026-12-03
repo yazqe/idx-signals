@@ -1458,3 +1458,6 @@ signal_date,ticker,strategy,side,entry_price,ret_1d,ret_5d,ret_20d,computed_at
 2026-12-01,RATU,vol_breakout_up,BUY,2330,-0.0386,,,2026-12-02T05:17:15
 2026-12-01,BULL,vol_breakout_up,BUY,264,0.0,,,2026-12-02T05:17:15
 2026-12-01,APLN,vol_breakout_up,BUY,87,0.0115,,,2026-12-02T05:17:15
+2026-12-02,BNBR,vol_breakout_up,BUY,50,0.0,,,2026-12-03T05:17:25
+2026-12-02,KOTA,vol_breakout_up,BUY,75,-0.0267,,,2026-12-03T05:17:25
+2026-12-02,ASHA,vol_breakout_up,BUY,36,0.0,,,2026-12-03T05:17:25
