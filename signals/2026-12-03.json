@@ -1,1 +1,32 @@
-[]
+[
+  {
+    "ticker": "TOBA",
+    "strategy": "vol_breakout_up",
+    "side": "BUY",
+    "close": 434,
+    "vol_ratio": 4.2,
+    "pct_chg": 9.05,
+    "note": "Volume 4.2x avg + price +9.05%",
+    "history": {
+      "tier": "medium",
+      "edge_5d": 0.0473,
+      "win_5d": 0.5,
+      "n": 34
+    }
+  },
+  {
+    "ticker": "KIJA",
+    "strategy": "vol_breakout_up",
+    "side": "BUY",
+    "close": 119,
+    "vol_ratio": 3.5,
+    "pct_chg": 4.39,
+    "note": "Volume 3.5x avg + price +4.39%",
+    "history": {
+      "tier": "medium",
+      "edge_5d": 0.03,
+      "win_5d": 0.364,
+      "n": 11
+    }
+  }
+]
